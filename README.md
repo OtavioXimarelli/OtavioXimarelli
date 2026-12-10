@@ -1,134 +1,142 @@
 <div align="center">
   <a href="https://www.linkedin.com/in/otavioximarelli/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/ximarelli.dev/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Instagram" />
   </a>
   <a href="mailto:otavioxima@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Email" />
   </a>
   <a href="https://ximarelli.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-ximarelli.dev-%231579F6?style=for-the-badge&logo=vercel&logoColor=white" height="25" alt="portfolio button"  />
+    <img src="https://img.shields.io/badge/Portfolio-ximarelli.dev-%231579F6?style=for-the-badge&logo=vercel&logoColor=white" height="25" alt="Portfolio" />
   </a>
 </div>
 
-# <h1 align="center">Otavio Ximarelli</h1>
+<h1 align="center">Otavio Ximarelli</h1>
+
+<p align="center">
+  Brazilian backend developer building reliable APIs, full-stack products, and open-source software.
+</p>
 
 ---
 
-## 🗳️ Core Contributor at QuoteVote
+## 🗳️ Core Contributor at Quote.Vote
 
 <div align="center">
+  <a href="https://github.com/QuoteVote/quotevote-next">
+    <img src="https://img.shields.io/badge/Quote.Vote-Core%20Contributor-9cf?style=for-the-badge" alt="Quote.Vote Core Contributor" />
+  </a>
 
-<a href="https://github.com/quote-vote/quote.vote-next">
-  <img src="https://img.shields.io/badge/Quote.Vote%20Core%20Contributor-Node.js%20%7C%20TypeScript%20%7C%20GraphQL-9cf?style=for-the-badge" alt="QuoteVote" />
-</a>
-  
-**Helping build the next generation of social platforms!**  
-Core backend/devops contributor for [QuoteVote](https://github.com/QuoteVote/quotevote-next):  
-A modern, open-source, text-only platform fostering real-time, deliberative chatrooms.
+  **Building tools for thoughtful, real-time dialogue.**
 
-- Full-stack refactor with Node.js 20+, Express 5, GraphQL (Apollo), MongoDB.
-- Led Dockerization and CI/CD modernization for the monorepo.
-- Migrating legacy logic to a robust, type-safe architecture with strict TypeScript and Next.js 16.
-- Collaborating on distributed systems principles, real-time communication and performance optimizations.
+  I contribute to the backend and DevOps work for [Quote.Vote](https://github.com/QuoteVote/quotevote-next), an open-source, text-only social platform where posts become chatrooms for quoting, voting, and discussion.
 </div>
+
+- Contributing to a full-stack TypeScript codebase with Next.js, React, Express, and GraphQL.
+- Working on backend modernization, Docker workflows, CI/CD, and maintainable monorepo tooling.
+- Interested in distributed systems, real-time communication, and performance.
 
 ---
 
 ## 🚀 Overview
 
-Hi, I’m **Otavio**, a passionate Brazilian backend developer focused on building robust, scalable, and user-centered software.
+Hi, I’m **Otavio**, a Brazilian software developer focused on backend engineering and practical, user-centered products.
 
-- 🏆 **Backend Specialist:** Java, Spring Boot, REST APIs, Security
-- 🧩 **Full-Stack Explorer:** TypeScript, Next.js, Node.js, NestJS
-- 💡 **DevOps & Cloud:** Docker, Linux, AWS, CI/CD, Nginx
-- 🤝 **Open-source first** — ask me about how to collaborate!
-- 📚 **Always Learning:** Distributed Systems, GraphQL, System Architecture
+- 🏆 **Backend:** Java, Spring Boot, REST APIs, Node.js, and TypeScript
+- 🧩 **Full stack:** Next.js, React, NestJS, and Express
+- 🛠️ **Infrastructure:** Docker, Linux, CI/CD, and cloud deployments
+- 🤝 **Open source:** building and contributing to projects with real users
+- 📚 **Currently learning:** distributed systems, GraphQL, and software architecture
 
 ---
 
-## 🛠️ Tech Stack
-**Languages & Backend:**  
-Java · Spring Boot · Spring Security · Spring Data JPA · TypeScript · Node.js (Express/NestJS)  
-**Frontend/Fullstack:**  
-Next.js · React · TailwindCSS  
-**Databases:**  
-PostgreSQL · MongoDB · MySQL · Redis · Flyway  
-**DevOps/Cloud:**  
-Docker · Docker Compose · AWS (EC2) · Nginx · CI/CD · Linux  
-**Other:**  
-GraphQL · REST · PWA · Firebase
+## Tools I work with
+
+**Languages:**<br>
+Java · TypeScript · JavaScript · Python
+
+**Backend:**<br>
+Spring Boot · Spring Security · Node.js · Express · NestJS · REST · GraphQL
+
+**Frontend:**<br>
+Next.js · React · Tailwind CSS
+
+**Databases & data tools:**<br>
+PostgreSQL · MongoDB · MySQL · Redis · Prisma · Flyway
+
+**Infrastructure & delivery:**<br>
+Docker · Docker Compose · Linux · AWS · Nginx · CI/CD
 
 ---
 
 ## 🏅 Featured Projects
 
-### 🌹 [Rosário Vivo](https://github.com/OtavioXimarelli/HaveYouPrayedTheRosaryToday)
+### ✝️ [Evangelizae](https://github.com/OtavioXimarelli/Evangelizae)
 
-<a href="https://github.com/OtavioXimarelli/HaveYouPrayedTheRosaryToday">
-  <img src="https://img.shields.io/badge/Ros%C3%A1rio%20Vivo-Next.js%2016%20%7C%20NestJS%20%7C%20MongoDB-blueviolet?style=for-the-badge" alt="Rosário Vivo" />
-</a>
+An open-source Catholic companion for everyday prayer, built around **Veritas • Communio • Missio**. Evangelizae helps people pray the Rosary and follow the daily liturgy, with the goal of sending them back to ordinary life, family, parish, charity, and the sacraments.
 
-A **Catholic spiritual platform** to deepen and organize your prayer life—track your daily Rosary, meditate on Mysteries, access a curated spiritual library, and celebrate your faith with gamified streaks.
+- **Guided Rosary:** all 73 steps, day-specific mysteries, saved sessions, resume, and offline access.
+- **Daily liturgy:** displays the date, source, and freshness honestly; unavailable readings are never replaced with invented or stale content.
+- **Personal sanctuary:** optional local onboarding, a daily prayer invitation, and a quiet seven-day history.
+- **Local-first privacy:** no account required; preferences and prayer data stay on the device, with export and complete deletion controls.
+- **Installable web app:** responsive PWA with offline support for a previously loaded Rosary.
+- **Web stack:** Next.js 16, React 19, TypeScript, and Tailwind CSS.
+- **Backend:** a separate [Java/Spring API](https://github.com/OtavioXimarelli/EvangelizaeBackend) stores and serves the daily liturgy.
+- **Mobile:** the companion [Flutter app](https://github.com/OtavioXimarelli/evangelizae_app) brings the same prayer experience to native mobile.
 
-- Full installable PWA, responsive and optimized for mobile and desktop.
-- Daily check-ins with selection of Mysteries, intentions, reflections and feedback.
-- Automatic streak tracker and achievement system for continuous motivation.
-- Dynamic content library with teachings, traditional prayers and resources.
-- Built as a full-stack monorepo: Next.js 16 (App Router) frontend, NestJS 10 API, MongoDB 7.
-- Fully containerized for deployment with Docker Compose and Coolify.
-- **Domain:** [HaveYouPrayedTheRosaryToday](https://github.com/OtavioXimarelli/HaveYouPrayedTheRosaryToday)
+The beta intentionally avoids social feeds, engagement mechanics, ads, and paywalls. The product is a tool for prayer—not a replacement for the Church or parish life.
 
----
+### 📱 [Evangelizae Mobile](https://github.com/OtavioXimarelli/evangelizae_app)
+
+A native **Flutter and Dart** companion for Android and iOS, built to carry Evangelizae's quiet, local-first prayer experience onto mobile. The app is in development; store release still depends on final device accessibility and pastoral review.
+
+- Sanctuary, guided Rosary, daily liturgy, history, and settings in a focused mobile experience.
+- Local account-free onboarding, saved prayer sessions, and local data export and deletion.
+- A pure-Dart domain package shares the Rosary engine and storage contract; parity tests compare its behavior with the web implementation.
+- **Mobile stack:** Flutter, Dart, Riverpod, and Isar-backed local persistence.
+- Opt-in prayer focus controls and daily reminders; no streaks, rewards, or attention-grabbing notifications.
+
+### 📜 [LiturgyScraper](https://github.com/OtavioXimarelli/LiturgyScraper)
+
+A Python ingestion service that supplies Evangelizae's daily liturgy API with validated source material.
+
+- Collects the liturgy from CNBB / Igreja em Oração as the primary source.
+- Uses Vatican News for best-effort reference validation; a validation outage does not block valid primary-source content.
+- Validates the complete date batch before sending it to the Java/Spring API.
+- **Stack:** Python, Pydantic, httpx, BeautifulSoup, pytest, and Docker.
+
+### 🗳️ [Quote.Vote](https://github.com/QuoteVote/quotevote-next)
+
+An open-source, text-only social platform for thoughtful dialogue. Each post opens a space where people can quote, vote, and respond in real time.
+
+- Core contributor focused on backend and DevOps.
+- TypeScript monorepo with a Next.js and React frontend and an Express/GraphQL backend.
+- Working on modernization, CI/CD, Docker, and reliability.
+
+### ⚽ CAF Torneio — Real-Time Tournament Management
+
+A full-stack platform for organizing amateur football tournaments and following matches.
+
+- Admin tools for managing organizations, teams, players, tournaments, and matches.
+- Round-robin fixture generation, standings, scorers, cards, and suspensions.
+- Live match timer and event tracking, with a public tournament portal.
+- **Stack:** Nx, NestJS, PostgreSQL, Prisma, React, Vite, and Material UI.
 
 ### 🧑‍💻 [ximarelli.dev](https://ximarelli.dev)
 
-<a href="https://ximarelli.dev">
-  <img src="https://img.shields.io/badge/Portfolio-ximarelli.dev-informational?style=for-the-badge" alt="ximarelli.dev" />
-</a>
+My personal portfolio, bringing together my work, projects, and ways to get in touch.
 
-**Personal portfolio and technical blog:**  
-Showcasing who I am and what I do, built to be fast and accessible.
+## Find me
 
-- Clean, modern design with responsive layouts and dark/light themes.
-- Projects gallery with detailed writeups and live links.
-- Dev blog with posts on backend, infrastructure, and productivity.
-- Powered by Next.js 14, TypeScript, TailwindCSS, and deployed to Vercel.
-- Dockerized for professional development workflow and easy portability.
-- <strong><a href="https://ximarelli.dev"><kbd>🌐 ximarelli.dev</kbd></a></strong>
+- [LinkedIn](https://www.linkedin.com/in/otavioximarelli/)
+- [Instagram](https://www.instagram.com/ximarelli.dev/)
+- [Portfolio](https://ximarelli.dev)
+- [Email](mailto:otavioxima@gmail.com)
 
 ---
-
-### ⚽ CAF Torneio – Real-Time Sports Management
-CAF Torneio is a full-stack, modular platform for managing and tracking amateur football tournaments.
-
-* Live Experience: Real-time match timer, event tracking (goals, cards), and dynamic scoreboards.
-* Competition Engine: Automated fixture generation (Round-Robin) and dynamic standings calculations (wins, draws, goal differences).
-* Administrative Control: Admin dashboard for team management, logo uploads, and an intelligent penalty/suspension system.
-* Premium Tech Stack: Monorepo architecture (Nx) powered by NestJS (REST API), PostgreSQL (Prisma), and React + Vite on the frontend.
-* Quality & Design: Highly responsive interface built with Material UI (MUI), Framer Motion, and TailwindCSS, fully integrated with Google Analytics 4.
-
-
----
-
-### 🍽️ [AiFoodApp](https://github.com/OtavioXimarelli/AiFoodApp)
-
-Full-stack nutrition and food management tool powered by AI.
-
-- Google OAuth2 authentication, session persistence with Spring Session JDBC.
-- Complete CRUD for foods with nutritional data and user-specific preferences.
-- AI-powered recipe generation using Spring AI and the Maritaca API—get meal suggestions based on your pantry and dietary goals!
-- Clean, dashboard-style UI.
-- Technologies: Spring Boot, PostgreSQL, Redis, Flyway, Docker Compose, Nginx.
-- Built for easy public cloud deployment, runs on AWS EC2.
-- 🌍 **Demo (currently offline):** [aifoodapp.site](https://aifoodapp.site)
-
----
-
-<img src="https://raw.githubusercontent.com/OtavioXimarelli/OtavioXimarelli/output/snake.svg" alt="Snake animation" />
 
 <div align="center">
-  <h3>Let’s Connect & Build Amazing Things Together! 🚀</h3>
+  <img src="https://raw.githubusercontent.com/OtavioXimarelli/OtavioXimarelli/output/snake.svg" alt="Contribution snake animation" />
+  <h3>Let’s connect and build something meaningful! 🚀</h3>
 </div>
